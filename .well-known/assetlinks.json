@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.zokki.offlinegames",
+      "sha256_cert_fingerprints": [
+        "REPLACE_WITH_UPPERCASE_PLAY_APP_SIGNING_SHA256_FINGERPRINT",
+        "98:EF:5B:FA:20:7A:25:78:53:B9:83:23:A2:59:60:48:C9:C9:D6:A7:99:FA:1C:28:61:38:00:9A:60:AE:D7:F4"
+      ]
+    }
+  }
+]
